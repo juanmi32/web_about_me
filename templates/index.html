@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio - Juan Miguel Arciniegas</title>
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="header">
+        <nav class="header__nav">
+            <ul class="nav__list">
+                <li><a href="#home">INICIO</a></li>
+                <li><a href="#about">SOBRE MÍ</a></li>
+                <li><a href="#skills">HABILIDADES</a></li>
+                <li><a href="#projects">PROYECTOS</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main">
+
+        <!-- INICIO -->
+        <section class="home" id="home">
+
+            <h1 class="home__title">
+                Juan Miguel Arciniegas
+            </h1>
+
+            <p class="home__subtitle">
+                PROGRAMACIÓN, DESARROLLO WEB, VIDEOJUEGOS Y ANIMACIÓN 3D
+            </p>
+
+            <a href="#projects" class="home__button">
+                VER MIS PROYECTOS
+            </a>
+
+        </section>
+
+        <!-- SOBRE MÍ -->
+        <section class="about" id="about">
+
+            <h2 class="about__title">SOBRE MÍ</h2>
+
+            <div class="about__info">
+
+                <p class="about__text">
+                    ¡Hola! Soy Juan Miguel Arciniegas, estudiante
+                    apasionado por la tecnología, la programación
+                    y el diseño digital.
+
+                    Me interesa el desarrollo de videojuegos,
+                    la creación de páginas web y el mundo del
+                    modelado y la animación 3D.
+
+                    Disfruto programar juegos, diseñar personajes,
+                    crear mundos virtuales y experimentar
+                    con nuevas ideas.
+                </p>
+
+                <img
+                    class="about__img"
+                    src="../static/img/programacion.png"
+                    alt="Ilustración de programación y videojuegos"
+                >
+
+            </div>
+
+        </section>
+
+        <!-- HABILIDADES -->
+        <section class="skills" id="skills">
+
+            <h2 class="skills__title">MIS HABILIDADES</h2>
+
+            <ul class="skills__list">
+
+                <li class="skill">
+                    <img src="../static/img/python.png" alt="Python">
+                    <h3>Python</h3>
+                    <p>Programación</p>
+                </li>
+
+                <li class="skill">
+                    <img src="../static/img/html.png" alt="HTML y CSS">
+                    <h3>HTML y CSS</h3>
+                    <p>Desarrollo web</p>
+                </li>
+
+                <li class="skill">
+                    <img src="../static/img/blender.png" alt="Blender">
+                    <h3>Blender</h3>
+                    <p>Animación 3D</p>
+                </li>
+
+                <li class="skill">
+                    <img src="../static/img/unity.png" alt="Unity">
+                    <h3>Unity</h3>
+                    <p>Desarrollo de videojuegos</p>
+                </li>
+
+            </ul>
+
+        </section>
+
+        <!-- PROYECTOS -->
+        <section class="projects" id="projects">
+
+            <h2 class="projects__title">MIS PROYECTOS</h2>
+
+            <div class="projects__list">
+
+                <!-- PROYECTO UNITY -->
+                <article class="project">
+
+                    <h3 class="project__title">
+                        El último micromante
+                    </h3>
+
+                    <img
+                        class="project__img"
+                        src="../static/img/micromante.png"
+                        alt="Videojuego El último micromante"
+                    >
+
+                    <p class="project__text">
+                        Videojuego de acción y plataformas
+                        desarrollado en Unity.
+
+                        El objetivo es derrotar enemigos y
+                        avanzar por diferentes niveles.
+
+                        Trabajé en los controles del personaje,
+                        los enemigos, los menús, los niveles
+                        y las mecánicas del juego.
+                    </p>
+
+                </article>
+
+                
+                <!-- PROYECTO BLENDER -->
+                <article class="project">
+
+                    <h3 class="project__title">
+                        Animación de escena 3D
+                    </h3>
+
+                    <video class="project__video" controls>
+                        <source
+                            src="../static/img/animacion-blender.mp4"
+                            type="video/mp4"
+                        >
+                        Tu navegador no puede reproducir este video.
+                    </video>
+
+                    <p class="project__text">
+                        Animación realizada en Blender utilizando
+                        modelos 3D existentes.
+
+                        La cámara permanece fija mientras
+                        los objetos de la escena se mueven.
+                    </p>
+
+                </article>
+
+                <!-- PROYECTO ESP32 Y BLYNK -->
+                <article class="project">
+
+                    <h3 class="project__title">
+                        Maqueta inteligente con ESP32 y Blynk
+                    </h3>
+
+                    <img
+                        class="project__img"
+                        src="../static/img/maqueta.png"
+                        alt="Maqueta inteligente"
+                    >
+
+                    <p class="project__text">
+                        Construí desde cero una maqueta de una cueva
+                        con animales y vegetación.
+
+                        Utilicé un ESP32 conectado a Blynk para
+                        controlar los LED de forma remota desde
+                        una aplicación.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+        <p>Juan Miguel Arciniegas | Portafolio personal</p>
+    </footer>
+
+</body>
+</html>
